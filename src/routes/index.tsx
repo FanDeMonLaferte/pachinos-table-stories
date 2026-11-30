@@ -13,7 +13,7 @@ import brownie from "@/assets/brownie.jpg";
 import coctel from "@/assets/coctel.jpg";
 import chilaquiles from "@/assets/chilaquiles.jpg";
 import camarones from "@/assets/camarones.jpg";
-import logoCucei from "@/assets/logo-cucei.jpg.asset.json";
+import logoCucei from "@/assets/logo-cucei.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -149,7 +149,7 @@ function Index() {
           </div>
           <div className="flex items-center gap-6 rounded-xl border border-accent/40 p-6">
             <div className="flex h-28 w-24 shrink-0 items-center justify-center rounded-lg bg-card p-2">
-              <img id="logo-cucei" src={logoCucei.url} alt="Logo CUCEI" className="h-full w-full object-contain" />
+              <img id="logo-cucei" src={logoCucei} alt="Logo CUCEI" className="h-full w-full object-contain" />
             </div>
             <dl className="space-y-1 text-sm">
               <p className="mb-2 font-bold uppercase tracking-widest text-accent">Proyecto académico</p>
