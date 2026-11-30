@@ -13,6 +13,7 @@ import brownie from "@/assets/brownie.jpg";
 import coctel from "@/assets/coctel.jpg";
 import chilaquiles from "@/assets/chilaquiles.jpg";
 import camarones from "@/assets/camarones.jpg";
+import logoCucei from "@/assets/logo-cucei.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -147,11 +148,8 @@ function Index() {
             <p className="mt-1 opacity-80">(373) 734-0980 · Zapotlanejo, Jalisco</p>
           </div>
           <div className="flex items-center gap-6 rounded-xl border border-accent/40 p-6">
-            <div className="relative flex h-24 w-24 shrink-0 items-center justify-center rounded-lg border-2 border-dashed border-accent/60 font-display text-lg font-bold text-accent">
-              CUCEI
-              <img id="logo-cucei" src="/logo-cucei.png" alt="Logo CUCEI"
-              onError={(e) => { e.currentTarget.style.visibility = "hidden"; }}
-              className="absolute inset-0 h-full w-full rounded-lg bg-wood-foreground object-contain p-2" />
+            <div className="flex h-28 w-24 shrink-0 items-center justify-center rounded-lg bg-card p-2">
+              <img id="logo-cucei" src={logoCucei.url} alt="Logo CUCEI" className="h-full w-full object-contain" />
             </div>
             <dl className="space-y-1 text-sm">
               <p className="mb-2 font-bold uppercase tracking-widest text-accent">Proyecto académico</p>
